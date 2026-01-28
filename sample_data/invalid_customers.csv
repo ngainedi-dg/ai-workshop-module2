@@ -1,0 +1,11 @@
+customer_id,name,email,phone,age
+CUST011,Bob Test,invalid-email,555-123-4567,25
+CUST012,Alice Wonder,alice@example.com,123-456,30
+CUST013,Charlie Brown,charlie@email.com,555-234-5678,15
+CUST014,,missing.name@example.com,555-345-6789,28
+CUST015,Too Young,young@example.com,555-456-7890,12
+CUST016,Bad Email,notemail,555-567-8901,35
+CUST017,Short Phone,short@example.com,1234,40
+CUST018,Missing Data,,,
+CUST019,Negative Age,negative@example.com,555-678-9012,-5
+CUST020,Bad All,bad-email,bad-phone,not-a-number

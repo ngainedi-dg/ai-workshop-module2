@@ -1,0 +1,21 @@
+database:
+  host: localhost
+  port: 5432
+  name: customer_db
+  type: sqlite
+  file: data/customers.db
+
+validation_rules:
+  email_required: true
+  phone_format: US
+  min_age: 18
+  max_name_length: 100
+
+logging:
+  level: INFO
+  file: logs/validator.log
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+
+processing:
+  batch_size: 1000
+  max_file_size_mb: 100

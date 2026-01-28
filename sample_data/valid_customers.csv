@@ -1,0 +1,11 @@
+customer_id,name,email,phone,age
+CUST001,John Smith,john.smith@example.com,(555) 123-4567,35
+CUST002,Sarah Johnson,sarah.j@email.com,555-234-5678,28
+CUST003,Michael Brown,mbrown@company.org,5553456789,42
+CUST004,Emily Davis,emily.davis@mail.com,(555) 456-7890,31
+CUST005,David Wilson,dwilson@example.net,555-567-8901,45
+CUST006,Lisa Anderson,lisa.anderson@email.com,5556789012,29
+CUST007,James Martinez,jmartinez@company.com,(555) 789-0123,38
+CUST008,Jennifer Taylor,jtaylor@example.org,555-890-1234,33
+CUST009,Robert Thomas,rthomas@mail.net,5559012345,41
+CUST010,Mary Garcia,mgarcia@email.com,(555) 012-3456,27
