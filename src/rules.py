@@ -19,7 +19,11 @@ def validate_email(email: str) -> bool:
         return False
     
     pattern = r'^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$'
-    return bool(re.match(pattern, email))
+    
+    # BUG 2: Logic is inverted!
+    if not re.match(pattern, email):
+        return True  # Should return False
+    return False      # Should return True
 
 
 def validate_phone(phone: str) -> bool:
