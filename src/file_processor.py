@@ -28,9 +28,6 @@ class FileProcessor:
         """
         Check if customer ID already exists in database.
         
-        BUG 3: This method makes individual database queries - N+1 problem!
-        Also has SQL injection vulnerability.
-        
         Args:
             customer_id: Customer ID to check
             
@@ -41,7 +38,6 @@ class FileProcessor:
         conn = sqlite3.connect(self.db_handler.db_path)
         cursor = conn.cursor()
         
-        # SQL INJECTION VULNERABILITY: Using string formatting
         query = f"SELECT COUNT(*) FROM customers WHERE id = '{customer_id}'"
         cursor.execute(query)
         result = cursor.fetchone()
@@ -53,9 +49,6 @@ class FileProcessor:
     def process_file(self, filepath: str) -> Dict[str, Any]:
         """
         Process a CSV file containing customer data.
-        
-        BUG 3: Calls check_duplicate_in_db() for EVERY row - N+1 query problem!
-        For 10,000 rows, this makes 10,000 individual database queries.
         
         Args:
             filepath: Path to CSV file
